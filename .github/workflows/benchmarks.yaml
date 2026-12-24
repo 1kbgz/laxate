@@ -67,7 +67,7 @@ jobs:
           fetch-depth: 0
           ref: ${{ github.event.inputs.branch || github.ref }}
 
-      - uses: actions-ext/python/setup@main
+      - uses: actions-ext/python/setup@fb98dab1f2c7df3a66fa52c2bdf5525ec28b2c4e
         with:
           version: ${{ github.event.inputs.python_version || '3.11' }}
 
@@ -105,7 +105,7 @@ jobs:
           fetch-depth: 0
           ref: ${{ github.event.inputs.branch || github.ref }}
 
-      - uses: actions-ext/python/setup@main
+      - uses: actions-ext/python/setup@fb98dab1f2c7df3a66fa52c2bdf5525ec28b2c4e
         with:
           version: ${{ github.event.inputs.python_version || '3.11' }}
 
